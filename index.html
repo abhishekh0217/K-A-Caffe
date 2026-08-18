@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>K&A CAFE TABLE | Varanasi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        <span>K&A</span>
+        <small>CAFE TABLE</small>
+    </a>
+
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">Experience</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+
+        <button class="cart-button" onclick="openCart()">
+            🛒
+            <span id="cartCount">0</span>
+        </button>
+
+        <button class="nav-book" onclick="openBooking()">
+            Reserve Table
+        </button>
+
+    </div>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">WELCOME TO K&A</p>
+
+        <h1>
+            Where Every Table
+            <em>Becomes a Memory.</em>
+        </h1>
+
+        <p class="hero-text">
+            An elegant dining experience in the heart of Varanasi.
+            Fine food, beautiful moments and unforgettable evenings.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="primary-btn" onclick="openBooking()">
+                Reserve Your Table →
+            </button>
+
+            <a href="#menu" class="secondary-btn">
+                Explore Menu
+            </a>
+
+        </div>
+
+        <div class="hero-info">
+
+            <div>
+                <strong>01</strong>
+                <span>Signature Dining</span>
+            </div>
+
+            <div>
+                <strong>02</strong>
+                <span>Premium Ambience</span>
+            </div>
+
+            <div>
+                <strong>03</strong>
+                <span>Made With Love</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= INTRO ================= -->
+
+<section class="intro" id="experience">
+
+    <div>
+
+        <p class="section-label">
+            THE K&A EXPERIENCE
+        </p>
+
+        <h2>
+            Taste that stays.
+            <br>
+            <em>Memories that last.</em>
+        </h2>
+
+    </div>
+
+    <div class="intro-right">
+
+        <p>
+            At K&A CAFE TABLE, dining is more than food.
+            It's about conversations, celebrations, laughter
+            and the little moments that deserve to be remembered.
+        </p>
+
+        <p>
+            From a peaceful coffee date to a special dinner,
+            every table is prepared to make your moment special.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MENU ================= -->
+
+<section class="menu-section" id="menu">
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            OUR MENU
+        </p>
+
+        <h2>
+            Something for
+            <em>every craving.</em>
+        </h2>
+
+        <p>
+            Choose your favourite dishes and add them to your order.
+        </p>
+
+    </div>
+
+
+    <!-- CATEGORIES -->
+
+    <div class="categories">
+
+        <button class="category active"
+                onclick="filterMenu('all', this)">
+            All
+        </button>
+
+        <button class="category"
+                onclick="filterMenu('pizza', this)">
+            Pizza
+        </button>
+
+        <button class="category"
+                onclick="filterMenu('burger', this)">
+            Burger
+        </button>
+
+        <button class="category"
+                onclick="filterMenu('snacks', this)">
+            Snacks
+        </button>
+
+        <button class="category"
+                onclick="filterMenu('noodles', this)">
+            Noodles
+        </button>
+
+        <button class="category"
+                onclick="filterMenu('coffee', this)">
+            Coffee
+        </button>
+
+        <button class="category"
+                onclick="filterMenu('dessert', this)">
+            Desserts
+        </button>
+
+    </div>
+
+
+    <!-- MENU GRID -->
+
+    <div class="menu-grid">
+
+
+        <!-- PIZZA -->
+
+        <article class="food-card"
+                 data-category="pizza"
+                 data-name="K&A Signature Pizza"
+                 data-price="299">
+
+            <div class="food-image pizza-image">
+                <span>BESTSELLER</span>
+            </div>
+
+            <div class="food-content">
+
+                <h3>K&A Signature Pizza</h3>
+
+                <p>
+                    Loaded cheese, fresh vegetables
+                    & signature sauce.
+                </p>
+
+                <div class="food-bottom">
+
+                    <strong>₹299</strong>
+
+                    <button onclick="addToCart(this)">
+                        Add +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- BURGER -->
+
+        <article class="food-card"
+                 data-category="burger"
+                 data-name="K&A Classic Burger"
+                 data-price="229">
+
+            <div class="food-image burger-image"></div>
+
+            <div class="food-content">
+
+                <h3>K&A Classic Burger</h3>
+
+                <p>
+                    Crispy patty, cheese, fresh lettuce
+                    & special sauce.
+                </p>
+
+                <div class="food-bottom">
+
+                    <strong>₹229</strong>
+
+                    <button onclick="addToCart(this)">
+                        Add +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- NOODLES -->
+
+        <article class="food-card"
+                 data-category="noodles"
+                 data-name="Wok Tossed Noodles"
+                 data-price="199">
+
+            <div class="food-image noodles-image"></div>
+
+            <div class="food-content">
+
+                <h3>Wok Tossed Noodles</h3>
+
+                <p>
+                    Fresh vegetables tossed with
+                    aromatic Asian flavours.
+                </p>
+
+                <div class="food-bottom">
+
+                    <strong>₹199</strong>
+
+                    <button onclick="addToCart(this)">
+                        Add +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- SNACKS -->
+
+        <article class="food-card"
+                 data-category="snacks"
+                 data-name="Crispy Finger Platter"
+                 data-price="179">
+
+            <div class="food-image snacks-image"></div>
+
+            <div class="food-content">
+
+                <h3>Crispy Finger Platter</h3>
+
+                <p>
+                    Perfectly crispy bites with
+                    creamy dip.
+                </p>
+
+                <div class="food-bottom">
+
+                    <strong>₹179</strong>
+
+                    <button onclick="addToCart(this)">
+                        Add +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- COFFEE -->
+
+        <article class="food-card"
+                 data-category="coffee"
+                 data-name="Signature Cold Coffee"
+                 data-price="149">
+
+            <div class="food-image coffee-image"></div>
+
+            <div class="food-content">
+
+                <h3>Signature Cold Coffee</h3>
+
+                <p>
+                    Rich, creamy and chilled
+                    to perfection.
+                </p>
+
+                <div class="food-bottom">
+
+                    <strong>₹149</strong>
+
+                    <button onclick="addToCart(this)">
+                        Add +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- DESSERT -->
+
+        <article class="food-card"
+                 data-category="dessert"
+                 data-name="Chocolate Delight"
+                 data-price="169">
+
+            <div class="food-image dessert-image"></div>
+
+            <div class="food-content">
+
+                <h3>Chocolate Delight</h3>
+
+                <p>
+                    A rich dessert created
+                    for sweet endings.
+                </p>
+
+                <div class="food-bottom">
+
+                    <strong>₹169</strong>
+
+                    <button onclick="addToCart(this)">
+                        Add +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= EXPERIENCE ================= -->
+
+<section class="experience">
+
+    <div class="experience-card">
+
+        <div class="experience-number">
+            01
+        </div>
+
+        <h3>
+            Beautiful Ambience
+        </h3>
+
+        <p>
+            An elegant atmosphere designed for
+            dates, celebrations and conversations.
+        </p>
+
+    </div>
+
+
+    <div class="experience-card">
+
+        <div class="experience-number">
+            02
+        </div>
+
+        <h3>
+            Fresh Ingredients
+        </h3>
+
+        <p>
+            Carefully selected ingredients and
+            freshly prepared dishes.
+        </p>
+
+    </div>
+
+
+    <div class="experience-card">
+
+        <div class="experience-number">
+            03
+        </div>
+
+        <h3>
+            Warm Hospitality
+        </h3>
+
+        <p>
+            Because every guest deserves to feel
+            special from beginning to end.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GALLERY ================= -->
+
+<section class="gallery" id="gallery">
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            A GLIMPSE OF K&A
+        </p>
+
+        <h2>
+            Moments worth
+            <em>remembering.</em>
+        </h2>
+
+    </div>
+
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item large gallery-one">
+            <span>THE AMBIENCE</span>
+        </div>
+
+        <div class="gallery-item gallery-two">
+            <span>THE FOOD</span>
+        </div>
+
+        <div class="gallery-item gallery-three">
+            <span>THE COFFEE</span>
+        </div>
+
+        <div class="gallery-item gallery-four">
+            <span>THE MOMENTS</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+    <div>
+
+        <p class="section-label">
+            YOUR TABLE IS WAITING
+        </p>
+
+        <h2>
+            Make tonight
+            <em>memorable.</em>
+        </h2>
+
+        <p>
+            Reserve your favourite table at K&A CAFE TABLE.
+        </p>
+
+    </div>
+
+    <button class="primary-btn"
+            onclick="openBooking()">
+        Reserve A Table →
+    </button>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact" id="contact">
+
+    <div class="contact-info">
+
+        <p class="section-label">
+            VISIT K&A
+        </p>
+
+        <h2>
+            Come, sit &
+            <em>stay awhile.</em>
+        </h2>
+
+
+        <div class="contact-details">
+
+            <div>
+                <span>LOCATION</span>
+                <p>
+                    Chaukaghat, Varanasi,
+                    Uttar Pradesh
+                </p>
+            </div>
+
+            <div>
+                <span>CALL / WHATSAPP</span>
+                <p>
+                    +91 92770 60493
+                </p>
+            </div>
+
+            <div>
+                <span>INSTAGRAM</span>
+                <p>
+                    @kacafferestu
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="map-box">
+
+        <div>
+
+            <span>📍</span>
+
+            <h3>
+                K&A CAFE TABLE
+            </h3>
+
+            <p>
+                Chaukaghat, Varanasi
+            </p>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Chaukaghat+Varanasi"
+               target="_blank">
+                Get Directions →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <span>K&A</span>
+
+        <small>
+            CAFE TABLE
+        </small>
+
+    </div>
+
+
+    <p>
+        © 2026 K&A CAFE TABLE.
+        Where every table becomes a memory.
+    </p>
+
+
+    <div class="social">
+
+        <a href="https://instagram.com/kacafferestu"
+           target="_blank">
+            Instagram
+        </a>
+
+        <a href="tel:+919277060493">
+            Call
+        </a>
+
+        <a href="https://wa.me/919277060493"
+           target="_blank">
+            WhatsApp
+        </a>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= CART ================= -->
+
+<div class="cart-overlay"
+     id="cartOverlay"
+     onclick="closeCart()">
+</div>
+
+
+<aside class="cart-panel"
+       id="cartPanel">
+
+    <div class="cart-header">
+
+        <div>
+            <p class="section-label">
+                YOUR ORDER
+            </p>
+
+            <h2>
+                My <em>Cart</em>
+            </h2>
+        </div>
+
+        <button onclick="closeCart()">
+            ×
+        </button>
+
+    </div>
+
+
+    <div id="cartItems"
+         class="cart-items">
+
+        <div class="empty-cart">
+
+            <div>
+                🛒
+            </div>
+
+            <h3>
+                Your cart is empty
+            </h3>
+
+            <p>
+                Add something delicious
+                from our menu.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+
+            <span>
+                Total
+            </span>
+
+            <strong id="cartTotal">
+                ₹0
+            </strong>
+
+        </div>
+
+
+        <button class="checkout-btn"
+                onclick="openCheckout()">
+
+            Continue to Order →
+
+        </button>
+
+    </div>
+
+</aside>
+
+
+<!-- ================= CHECKOUT ================= -->
+
+<div class="checkout-modal"
+     id="checkoutModal">
+
+    <div class="checkout-box">
+
+        <button class="close-btn"
+                onclick="closeCheckout()">
+            ×
+        </button>
+
+
+        <p class="section-label">
+            COMPLETE YOUR ORDER
+        </p>
+
+        <h2>
+            Almost <em>there.</em>
+        </h2>
+
+
+        <form id="orderForm">
+
+            <div class="input-group">
+
+                <label>
+                    Your Name
+                </label>
+
+                <input
+                    type="text"
+                    id="orderName"
+                    placeholder="Enter your name"
+                    required>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Mobile Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="orderPhone"
+                    placeholder="10 digit mobile number"
+                    pattern="[0-9]{10}"
+                    required>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Order Type
+                </label>
+
+                <select id="orderType">
+
+                    <option value="Dine In">
+                        Dine In
+                    </option>
+
+                    <option value="Take Away">
+                        Take Away
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Special Request
+                </label>
+
+                <textarea
+                    id="orderRequest"
+                    placeholder="Anything you want us to know?">
+                </textarea>
+
+            </div>
+
+
+            <div class="checkout-summary">
+
+                <span>
+                    Order Total
+                </span>
+
+                <strong id="checkoutTotal">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+            <button type="submit"
+                    class="booking-submit">
+
+                Send Order on WhatsApp →
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- ================= BOOKING ================= -->
+
+<div class="modal"
+     id="bookingModal">
+
+    <div class="booking-box">
+
+        <button class="close-btn"
+                onclick="closeBooking()">
+            ×
+        </button>
+
+
+        <div class="booking-heading">
+
+            <p class="section-label">
+                K&A CAFE TABLE
+            </p>
+
+            <h2>
+                Reserve your
+                <em>table.</em>
+            </h2>
+
+            <p>
+                Fill in your details and
+                continue on WhatsApp.
+            </p>
+
+        </div>
+
+
+        <form id="bookingForm">
+
+            <div class="form-row">
+
+                <div class="input-group">
+
+                    <label>
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        Mobile Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="10 digit mobile number"
+                        pattern="[0-9]{10}"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="input-group">
+
+                    <label>
+                        Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        required>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        Time
+                    </label>
+
+                    <input
+                        type="time"
+                        id="time"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Number of Guests
+                </label>
+
+                <select id="guests"
+                        required>
+
+                    <option value="">
+                        Select guests
+                    </option>
+
+                    <option>
+                        1 Guest
+                    </option>
+
+                    <option>
+                        2 Guests
+                    </option>
+
+                    <option>
+                        3 Guests
+                    </option>
+
+                    <option>
+                        4 Guests
+                    </option>
+
+                    <option>
+                        5 Guests
+                    </option>
+
+                    <option>
+                        6 Guests
+                    </option>
+
+                    <option>
+                        7 Guests
+                    </option>
+
+                    <option>
+                        8+ Guests
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Special Request
+                </label>
+
+                <textarea
+                    id="request"
+                    placeholder="Birthday, date, decoration, window table...">
+                </textarea>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="booking-submit">
+
+                Confirm Reservation on WhatsApp →
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
